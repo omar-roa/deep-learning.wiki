@@ -1,4 +1,4 @@
-Welcome to the deep-learning wiki!
+
 
     +-  01 - exploración de datos.ipynb
     +-  02 - preprocesado.ipynb
